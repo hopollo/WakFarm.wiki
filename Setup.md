@@ -7,7 +7,7 @@ Git : [WakFarm.git](https://github.com/hopollo/Wakfarm.git)
 1°) Unzip, make sure everything is in same folder.
 
 
-_In order to continue make sure [AutoIt](https://www.autoitscript.com/site/autoit/downloads/) is installed on you computer._  
+_In order to continue make sure [AutoIt](https://www.autoitscript.com/site/autoit/downloads/) is installed on your computer._  
 2°) Edit Wakfarm.au3 if needed  
 3°) Compile **Wakfarm.au3**  
 
